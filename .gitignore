@@ -1,0 +1,22 @@
+# Máquinas virtuales e imágenes de instalación
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+*.iso
+# Archivos temporales y privados
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+__pycache__/
+*.pyc
+.venv/
+~$*
+.DS_Store
+# Nuevas ejecuciones (los resultados originales permanecen versionados)
+pruebas_locales/
