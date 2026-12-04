@@ -1,0 +1,48 @@
+# Evidencias del informe final
+
+- [figura_01.png](figura_01.png): Figura 1. Configuración de la máquina virtual en VirtualBox (RAM, procesadores, disco)
+- [figura_02.png](figura_02.png): Figura 2. Configuración de la máquina virtual en VirtualBox (RAM, procesadores, disco)
+- [figura_03.png](figura_03.png): Figura 3. Regla de reenvío de puertos en la configuración de red de la VM
+- [figura_04.png](figura_04.png): Figura 4. Regla de reenvío de puertos en la configuración de red de la VM.
+- [figura_05.png](figura_05.png): Figura 5. Instalador Ubuntu Server
+- [figura_06.png](figura_06.png): Figura 6. Instalador: configuración de red con IP asignada por DHCP
+- [figura_07.png](figura_07.png): Figura 7. Configuración Ubuntu archive mirror
+- [figura_08.png](figura_08.png): Figura 8. Storage configuration
+- [figura_09.png](figura_09.png): Figura 9. Datos del perfil (nombre del servidor y usuario)
+- [figura_10.png](figura_10.png): Figura 10. Instalación del servidor OpenSSH
+- [figura_11.png](figura_11.png): Figura 11. Instalación exitosa
+- [figura_12.png](figura_12.png): Figura 12. Primer arranque: pantalla de inicio de sesión del servidor
+- [figura_13.png](figura_13.png): Figura 13. Creación del usuario fabricio y asignación al grupo sudo.
+- [figura_14.png](figura_14.png): Figura 14. Verificación del nombre del servidor y del sistema operativo con hostnamectl
+- [figura_15_a.png](figura_15_a.png): Figura 15. Conexión SSH desde PowerShell hacia el servidor (puerto 2222)
+- [figura_15_b.png](figura_15_b.png): Figura 15. Conexión SSH desde PowerShell hacia el servidor (puerto 2222)
+- [figura_16.png](figura_16.png): Figura 16. Herramienta htop ejecutándose en el servidor recién instalado
+- [figura_17.png](figura_17.png): Figura 17. Estado inicial del sistema: memoria, swap, CPU y disco
+- [figura_18.png](figura_18.png): Figura 18. Exportación de la VM como appliance
+- [figura_19.png](figura_19.png): Figura 19. Verificación inicial de los procesos activos y carga promedio del servidor Linux.
+- [figura_20.png](figura_20.png): Figura 20. Monitoreo de procesos y utilización de CPU mediante la herramienta htop.
+- [figura_21.png](figura_21.png): Figura 21. Ejecución de la prueba de sobrecarga de CPU mediante stress-ng.
+- [figura_22.png](figura_22.png): Figura 22. Incremento del consumo de CPU durante la prueba de estrés observado mediante htop.
+- [figura_23.png](figura_23.png): Figura 23. Resultado final de la prueba de estrés de CPU y métricas proporcionadas por stress-ng.
+- [figura_24.png](figura_24.png): Figura 24. Ejecución de un proceso de estrés en segundo plano y obtención de su PID.
+- [figura_25.png](figura_25.png): Figura 25. Modificación y verificación de la prioridad nice de un proceso mediante renice.
+- [figura_26.jpg](figura_26.jpg): Figura 26. Estado inicial de la memoria RAM y del área de intercambio.
+- [figura_27.jpg](figura_27.jpg): Figura 27. Información detallada de memoria proporcionada por el kernel.
+- [figura_28.jpg](figura_28.jpg): Figura 28. Estadísticas de memoria virtual antes de la sobrecarga.
+- [figura_29.jpg](figura_29.jpg): Figura 29. Inicio del programa de sobrecarga y primeras asignaciones.
+- [figura_30.jpg](figura_30.jpg): Figura 30. Proceso Python y consumo de memoria durante la sobrecarga.
+- [figura_31.jpg](figura_31.jpg): Figura 31. Estado de RAM y swap durante la fase de carga máxima.
+- [figura_32.jpg](figura_32.jpg): Figura 32. Finalización del programa y recuperación de la memoria.
+- [figura_33.jpg](figura_33.jpg): Figura 33. Registro de las métricas iniciales y finales en el archivo CSV.
+- [figura_35.png](figura_35.png): Figura 35. Diagrama del recorrido de una solicitud
+- [figura_36.png](figura_36.png): Figura 36. Prueba de iostat
+- [figura_37.png](figura_37.png): Figura 37. Prueba de copia de archivos
+- [figura_38.png](figura_38.png): Figura 38. Prueba de compresión y descompresión
+- [figura_39.png](figura_39.png): Figura 39. Prueba de escrituras concurrentes
+- [figura_40.png](figura_40.png): Figura 40. Verificación por SSH del estado normal (línea base en reposo) mediante uptime, free -m, vmstat, iostat y contadores PSI.
+- [figura_41.png](figura_41.png): Figura 41. Monitoreo comparativo durante el Escenario A adicional (sobrecarga de CPU) mediante mpstat -P ALL y /proc/pressure/cpu.
+- [figura_42.png](figura_42.png): Figura 42. Monitoreo comparativo durante el Escenario B adicional (alto consumo de RAM y Swap) con free -m, vmstat, ps y PSI de memoria.
+- [figura_43.png](figura_43.png): Figura 43. Monitoreo comparativo durante el Escenario C adicional (alto uso de disco E/S) mediante iostat -xz, vmstat y /proc/pressure/io.
+- [figura_47.png](figura_47.png): Figura 47. Captura SSH de la prueba de saturación simultánea verificando la concurrencia de CPU, Swap y colas de E/S en los contadores PSI.
+
+Las gráficas están en [graficas](../graficas/). Las capturas originales de memoria conservan la numeración de la guía.
