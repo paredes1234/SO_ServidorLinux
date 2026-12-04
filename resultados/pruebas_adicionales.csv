@@ -1,0 +1,21 @@
+Métrica / Indicador;Normal  (Reposo);Escenario A adicional (CPU);Escenario B adicional (RAM / Swap);Escenario C adicional (Disco E/S)
+Carga aplicada  (stress-ng);Sin carga artificial  (solo servicios base);--cpu 2  (35 s, 2 vCPU);--vm 2 --vm-bytes 1500M --vm-keep;--hdd 2 --hdd-bytes 512M (wr-seq, fdatasync)
+CPU % User (media / máx);0.80% / 8.42%;77.14% / 100.00%;20.40% / 51.79%;1.21% / 11.11%
+CPU % Kernel / Sys (media / máx);5.12% / 9.47%;22.86% / 100.00%;62.42% / 89.34%;27.55% / 36.26%
+CPU % I/O Wait (media / máx);0.15% / 1.06%;0.00% / 0.00%;12.78% / 32.14%;51.98% / 57.96%
+CPU % Idle (media / mín);93.93% / 82.11%;0.00% / 0.00%;4.41% / 0.00%;19.27% / 13.94%
+Load Average 1 min (media / máx);0.26 / 0.29;0.95 / 1.90*;2.04 / 2.18;2.33 / 2.83
+Procesos R / D (media / máx);1.1 R / 0.0 D;4.95 R (máx 10) / 0.05 D;3.41 R / 0.47 D (máx 3);1.80 R / 1.23 D (máx 2)
+Cambios de contexto / s (media);172.0;87.4;4819.0;8479.0
+RAM usada (métrica de la prueba adicional, MiB);248.4 (15.1%);249.1 (15.2%);1418.8 (máx 1465.0);229.3 (14.0%)
+Buffers / Page Cache (MiB);222.3;228.5;157.9 (mín 124.8);482.6 (máx 772.0)
+RAM disponible (MiB);1247.5;1245.3;79.4 (mín 38.6);1263.7
+Swap usado (MiB media / máx);3.9 / 3.9;18.4 / 18.4;771.6 / 859.8;15.7 / 15.7
+Swap-In / Swap-Out (tasa reportada);0.3 / 0.0;0.0 / 0.0;16,210 / 13,098;1.4 / 0.0
+Fallos de página mayores / s;0.19 (máx 3);0.14 (máx 2);2,501.2 (máx 3,969);1.40 (máx 37)
+Tráfico disco Lect. / Escr. (MB/s);0.00 / 0.01;0.02 / 0.04;65.16 / 51.19;0.31 / 44.67
+IOPS escritura sda (media / máx);1.0 / 15.0;8.5 / 139.4;540.6 / 3079.5;1564.3 / 1685.4
+Utilización sda (media / máx);0.34% / 2.90%;0.61% / 4.03%;75.38% / 90.32%;87.88% / 96.10%
+Cola sda (aqu-sz) / Await (ms);0.01 / 1.64;0.01 / 2.47;10.35 (máx 20.4) / 3.49;2.09 / 0.90
+PSI CPU / Mem / IO some (%);0.6 / 0.0 / 0.3;18.8 / 0.0 / 0.3;17.2 / 35.0 / 42.7;5.1 / 0.0 / 73.9
+PSI Mem full / IO full (%);0.00% / 0.22%;0.00% / 0.00%;29.65% / 21.70%;0.02% / 65.37%

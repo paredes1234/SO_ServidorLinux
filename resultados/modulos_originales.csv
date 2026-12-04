@@ -1,0 +1,5 @@
+Indicador;Módulo 2: CPU;Módulo 3: RAM y swap;Módulo 4: E/S
+Herramienta y carga;"stress-ng --cpu 2; 60 s configurados";"Python; bloques de 64 MiB; 1216 MiB asignados";"dd, cp y operaciones de compresión; copias concurrentes"
+Resultado principal;"100 % de utilización de CPU; load average hasta 2,62";"RAM usada máxima: 1568,55 MiB (95,5 %); disponible mínima: 73,95 MiB";"Copia: 0,029 s; compresión: 0,418 s; descompresión: 0,096 s; escrituras concurrentes: 0,036 s"
+Otros resultados;Modificación del valor nice a 15;"Swap: 3,47 → 71,45 → 33,65 MiB; 318 096 fallos totales, 71 mayores; 59 muestras";"Tiempos real, user y sys; monitoreo con iostat, iotop y vmstat"
+Interpretación;Contención de CPU y modificación de prioridad;Presión de memoria, intercambio y recuperación;"Actividad de almacenamiento y concurrencia; tiempos influidos por CPU y caché"

@@ -1,0 +1,4 @@
+Condición;Medición 1;Medición 2;Medición 3;Promedio
+Reposo;0,04 s;0,04 s;0,04 s;0,040 s
+Sobrecarga;0,08 s;0,04 s;0,04 s;0,053 s
+Recuperación;0,05 s;0,04 s;0,05 s;0,047 s

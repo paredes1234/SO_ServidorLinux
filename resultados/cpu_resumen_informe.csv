@@ -1,0 +1,5 @@
+Indicador;Antes de la prueba;Durante la prueba
+Procesos activos;44 tareas totales (1 en ejecución, 43 suspendidas);41 tareas totales + 2 trabajadores stress-ng-cpu (2–3 en ejecución simultánea)
+Uso de CPU;~0.8% – 2.6% (97.4% – 99.2% inactivo / idle);100.0% de utilización combinada en ambos núcleos virtuales (0.00% idle en pico de carga)
+Load average;0.17, 0.07, 0.08 (carga baja en 1, 5 y 15 min);0.75 al inicio hasta 2.62 en el primer minuto (saturación sobre 2 vCPU)
+Estado del servidor;"Estable y en reposo; procesos del sistema (systemd, sshd) operando con consumo mínimo y respuesta inmediata.";"Alta demanda de procesamiento; el planificador reparte equitativamente el tiempo de CPU entre los trabajadores manteniendo la respuesta por SSH."
